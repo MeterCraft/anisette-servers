@@ -12,5 +12,5 @@ To add your own Anisette server to the official list, your Anisette server must 
 4. HTTPS is recommended, but not necessary.
 
 ## Not My Custom Server
-I just added iloader to the list to use it put this into the server catalog list
+I just added iloader to the list to use it put this into the server catalog source
 https://tinyurl.com/anisettemc
