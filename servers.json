@@ -1,9 +1,9 @@
 {
     "servers": [
         {
-            "name": "SideStore",
-            "address": "https://ani.sidestore.io",
-            "kind": 2
+            "name": "iloader",
+            "address": "https://ani.iloader.app/",
+            "kind": 0
         },
         {
             "name": "SideStore (.app)",
@@ -106,9 +106,9 @@
             "kind": 0
         },
         {
-            "name": "iloader",
-            "address": "https://ani.iloader.app/",
-            "kind": 0
+            "name": "SideStore",
+            "address": "https://ani.sidestore.io",
+            "kind": 2
         },
         {
             "name": "Lill q",
